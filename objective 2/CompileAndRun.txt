@@ -1,0 +1,5 @@
+To compile and run:
+1)Type : (gcc main.c  arraylib.c -o prog) on the terminal 
+  press enter
+2)Then again type : (./prog)
+  press enter
